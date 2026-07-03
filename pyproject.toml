@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "homologador-registros-ml"
+version = "1.0.0"
+description = "Motor de homologación (record linkage) con búsqueda progresiva difusa y fallback ML."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "José Cantillo" }]
+dependencies = [
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "rapidfuzz>=3.9",
+    "scikit-learn>=1.5",
+    "joblib>=1.4",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

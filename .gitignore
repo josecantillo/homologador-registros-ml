@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Datos (los de data/ejemplo SÍ se versionan)
+*.xlsx
+*.csv
+!data/ejemplo/*.xlsx
+
+# Modelos y cachés generados
+*.pkl
+*.joblib
+models/
+cache/
+*.log
+
+# Salidas
+salida_homologacion.*
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
